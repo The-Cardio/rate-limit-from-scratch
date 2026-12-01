@@ -1,0 +1,31 @@
+
+{
+  "name": "rate-limit-from-scratch",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "tsx watch index.ts",
+		"start": "tsx index.ts",
+		"init-dummy": "node dummy-client.ts",
+		"build": "tsc",
+		"start:prod": "node dist/index.js",
+		"typecheck": "tsc --noEmit",
+		"check": "biome check .",
+		"check:fix": "biome check --write .",
+		"format": "biome format --write ."
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.5",
+		"@types/node": "^26.1.1",
+		"tsx": "^4.23.1",
+		"typescript": "^7.0.2"
+	},
+	"dependencies": {
+		"@types/express": "^5.0.6",
+		"express": "^5.2.1"
+	}
+}
